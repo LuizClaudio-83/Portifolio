@@ -3,190 +3,283 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f5f0">
-  <meta name="description" content="Portfólio profissional de Luiz Claudio Oliveira da Silva: trajetória, projetos como o CRT_Assist (suporte de TI em Windows com Python e PySide6) e contato.">
-  <title>Luiz Claudio Oliveira da Silva | Portfólio</title>
+  <meta name="theme-color" content="#f4f6f9">
+  <meta name="description" content="Portfólio de projetos de Luiz Claudio Oliveira da Silva, analista de TI no Rio de Janeiro. Estudo de caso do CRT_Assist: automação de suporte técnico em Windows com Python e PySide6.">
+  <title>Luiz Claudio Oliveira da Silva | Projetos de Automação em TI</title>
 
   <!-- Prévia ao compartilhar no LinkedIn, WhatsApp e X.
        Ao publicar, troque "og-cover.png" pelo endereço completo, ex.: https://seudominio/og-cover.png
        (o LinkedIn exige URL absoluta) e acrescente: <meta property="og:url" content="https://seudominio/"> -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
-  <meta property="og:site_name" content="Luiz Claudio · Portfólio">
-  <meta property="og:title" content="Luiz Claudio Oliveira da Silva | Portfólio">
-  <meta property="og:description" content="Projetos, trajetória e as ideias que me movem profissionalmente. Destaque: CRT_Assist, ferramenta de suporte de TI para Windows.">
+  <meta property="og:site_name" content="Luiz Claudio · Projetos">
+  <meta property="og:title" content="Luiz Claudio Oliveira da Silva | Projetos de Automação em TI">
+  <meta property="og:description" content="Estudo de caso do CRT_Assist: suporte de TI no Windows com diagnóstico guiado, log auditável e relatório PDF com evidências.">
   <meta property="og:image" content="og-cover.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Luiz Claudio Oliveira da Silva — Portfólio profissional">
+  <meta property="og:image:alt" content="Luiz Claudio Oliveira da Silva — Projetos de automação em TI, Rio de Janeiro">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23d6f36a'/%3E%3Ctext x='8' y='44' font-family='Arial,sans-serif' font-weight='800' font-size='30' fill='%2320231f'%3ELC%3C/text%3E%3Ccircle cx='54' cy='42' r='4' fill='%23ff8059'/%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2317243a'/%3E%3Ctext x='8' y='44' font-family='Arial,sans-serif' font-weight='800' font-size='30' fill='%23fffefa'%3ELC%3C/text%3E%3Ccircle cx='54' cy='42' r='4' fill='%23e87552'/%3E%3C/svg%3E">
+
+  <!-- Dados estruturados: ajudam buscadores a ligar este site ao seu LinkedIn e GitHub -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Luiz Claudio Oliveira da Silva",
+    "jobTitle": "Analista de TI e Governança",
+    "address": { "@type": "PostalAddress", "addressLocality": "Rio de Janeiro", "addressCountry": "BR" },
+    "sameAs": [
+      "https://www.linkedin.com/in/luiz-claudio-oliveira-da-silva-25758b49/",
+      "https://github.com/LuizClaudio-83"
+    ]
+  }
+  </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-  <header class="site-header">
-    <a class="wordmark" href="#inicio" aria-label="Luiz Claudio, início">LC<span>.</span></a>
+
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Luiz Claudio, início">
+      <span class="brand-mark">LC<span>.</span></span>
+      <span class="brand-caption">PROJETOS · AUTOMAÇÃO EM TI</span>
+    </a>
     <nav class="main-nav" aria-label="Navegação principal">
+      <a href="#caso">Estudo de caso</a>
+      <a href="#outros">Outros projetos</a>
       <a href="#sobre">Sobre</a>
-      <a href="#trajetoria">Trajetória</a>
-      <a href="#projetos">Projetos</a>
-      <a class="nav-contact" href="#contato">Vamos conversar <span aria-hidden="true">↗</span></a>
+      <a class="nav-linkedin" href="https://www.linkedin.com/in/luiz-claudio-oliveira-da-silva-25758b49/" target="_blank" rel="me noopener noreferrer">
+        <svg class="in-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.83v1.54h.06c.53-1 1.84-2.06 3.79-2.06 4.05 0 4.8 2.67 4.8 6.13V21h-4v-4.96c0-1.18-.02-2.7-1.65-2.7-1.65 0-1.9 1.29-1.9 2.62V21h-4V9.75Z"/></svg>
+        LinkedIn
+      </a>
     </nav>
   </header>
 
   <main id="conteudo">
-    <section class="hero page-width" id="inicio">
+    <!-- ============ TOPO ============ -->
+    <section class="hero page" id="inicio">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-dot"></span> PORTFÓLIO PROFISSIONAL</p>
-        <h1>Olá, eu sou<br><span>Luiz Claudio.</span></h1>
-        <p class="hero-intro">Um espaço para conhecer minha trajetória, meus projetos e as ideias que me movem profissionalmente.</p>
+        <p class="eyebrow"><span class="status-dot"></span>ANALISTA DE TI · RIO DE JANEIRO</p>
+        <h1>Automação que deixa o suporte de TI <em>mais rápido e auditável.</em></h1>
+        <p class="hero-intro">Sou Luiz Claudio, analista de TI e governança no CRT-RJ. Aqui mostro, em formato de estudo de caso, as ferramentas que desenvolvo para resolver problemas reais da operação.</p>
         <div class="hero-actions">
-          <a class="button button-dark" href="https://www.linkedin.com/in/luiz-claudio-oliveira-da-silva-25758b49/" target="_blank" rel="noopener noreferrer">
-            Meu LinkedIn <span aria-hidden="true">↗</span>
+          <a class="button button-dark" href="#caso">Ver o estudo de caso <span aria-hidden="true">↓</span></a>
+          <a class="button button-outline" href="https://www.linkedin.com/in/luiz-claudio-oliveira-da-silva-25758b49/" target="_blank" rel="me noopener noreferrer">
+            <svg class="in-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.83v1.54h.06c.53-1 1.84-2.06 3.79-2.06 4.05 0 4.8 2.67 4.8 6.13V21h-4v-4.96c0-1.18-.02-2.7-1.65-2.7-1.65 0-1.9 1.29-1.9 2.62V21h-4V9.75Z"/></svg>
+            Conectar no LinkedIn
           </a>
-          <a class="text-link" href="#projetos">Explorar o portfólio <span aria-hidden="true">↓</span></a>
         </div>
+        <ul class="hero-meta" aria-label="Resumo profissional">
+          <li><strong>CRT-RJ</strong><span>Analista de TI e Governança desde 2024</span></li>
+          <li><strong>SLA 95%+</strong><span>na gestão de chamados</span></li>
+          <li><strong>ADS</strong><span>Tecnólogo, Unicesumar</span></li>
+        </ul>
       </div>
-      <div class="hero-art" aria-label="Monograma LC em destaque">
-        <div class="art-orbit orbit-one"></div>
-        <div class="art-orbit orbit-two"></div>
-        <div class="art-card">
-          <span class="art-card-label">PESSOAS · IDEIAS · PROJETOS</span>
-          <span class="monogram">LC<span>.</span></span>
-          <span class="art-card-note">Construindo o próximo capítulo.</span>
+
+      <aside class="case-preview" aria-label="Resumo do projeto em destaque">
+        <div class="preview-top"><span>PROJETO EM DESTAQUE</span><span>01</span></div>
+        <p class="preview-name">CRT_Assist<span>_</span></p>
+        <p class="preview-lead">Atendimento de suporte técnico do início ao fim, com método e evidência.</p>
+        <ol class="preview-flow">
+          <li><b>01</b> Identifica a estação</li>
+          <li><b>02</b> Diagnostica e repara</li>
+          <li><b>03</b> Registra cada ação</li>
+          <li><b>04</b> Emite relatório PDF</li>
+        </ol>
+        <div class="preview-chips">
+          <span>Python</span><span>PySide6</span><span>Windows</span>
         </div>
-        <span class="art-spark spark-one" aria-hidden="true">✳</span>
-        <span class="art-spark spark-two" aria-hidden="true">✳</span>
-        <span class="art-caption">SÃO PAULO, BRASIL</span>
-      </div>
-      <a class="scroll-cue" href="#sobre"><span class="scroll-line"></span> ROLE PARA DESCOBRIR</a>
+      </aside>
     </section>
 
-    <section class="intro-section page-width" id="sobre">
-      <div class="section-index"><span>01</span> / SOBRE</div>
-      <div class="intro-content">
-        <p class="section-kicker">UM POUCO SOBRE MIM</p>
-        <h2>Experiência, aprendizado<br>e vontade de fazer bem feito.</h2>
-        <p class="body-copy">Sou Luiz Claudio. Gosto de entender como as coisas funcionam e de buscar soluções que tornem o dia a dia mais simples, organizado e confiável. Acredito que tecnologia faz sentido quando resolve problemas reais e ajuda pessoas.</p>
-        <p class="body-copy">No trabalho, valorizo responsabilidade, respeito e comunicação clara. Procuro ouvir, aprender continuamente e colaborar para que cada tarefa seja bem-feita — do primeiro diagnóstico até a entrega, com atenção aos detalhes.</p>
-        <p class="body-copy">Estou construindo minha trajetória com curiosidade e consistência. Aqui compartilho alguns projetos e aprendizados; os próximos capítulos ficam para uma boa conversa.</p>
-        <a class="inline-link" href="https://www.linkedin.com/in/luiz-claudio-oliveira-da-silva-25758b49/" target="_blank" rel="noopener noreferrer">
-          Mais sobre mim no LinkedIn <span aria-hidden="true">↗</span>
-        </a>
+    <!-- ============ ESTUDO DE CASO ============ -->
+    <section class="case page" id="caso">
+      <div class="case-head">
+        <p class="section-index">01 / ESTUDO DE CASO</p>
+        <h2>CRT_Assist</h2>
+        <p class="case-lead">Uma aplicação desktop que transforma o atendimento de suporte técnico em Windows em um fluxo guiado, registrado e auditável.</p>
       </div>
-      <div class="intro-aside">
-        <div class="aside-mark" aria-hidden="true">“</div>
-        <p>Profissionalismo no trabalho. Leveza no jeito de colaborar.</p>
-        <span>MEU JEITO DE FAZER</span>
-      </div>
-    </section>
 
-    <section class="journey-section" id="trajetoria">
-      <div class="page-width">
-        <div class="section-heading">
-          <div class="section-index"><span>02</span> / TRAJETÓRIA</div>
-          <p class="section-kicker">CONHECIMENTO COLOCADO EM PRÁTICA</p>
-          <h2>Uma jornada construída com<br><span>curiosidade e intenção.</span></h2>
-          <p class="journey-intro">Minha trajetória está em evolução. Busco compreender necessidades, agir com responsabilidade e transformar o que aprendo em soluções úteis no dia a dia. O CRT_Assist é um exemplo concreto desse processo — e uma parte do caminho que continua.</p>
-        </div>
-        <div class="journey-grid">
-          <article class="journey-card">
-            <span class="card-number">A</span>
-            <div class="card-icon" aria-hidden="true">↗</div>
-            <h3>Responsabilidade e clareza</h3>
-            <p>Acredito que responsabilidade se mostra nas atitudes: cumprir o que foi combinado, tratar cada pessoa com respeito e manter a qualidade mesmo nas tarefas menos visíveis. São princípios que procuro levar comigo em cada desafio.</p>
-            <span class="card-status">MEU JEITO DE TRABALHAR</span>
-          </article>
-          <article class="journey-card">
-            <span class="card-number">B</span>
-            <div class="card-icon card-icon-lime" aria-hidden="true">✳</div>
-            <h3>Da necessidade à ferramenta</h3>
-            <p>O CRT_Assist foi pensado para apoiar o suporte de TI em Windows: reúne inventário, diagnóstico e rotinas assistidas, mantendo registro das ações e evidências.</p>
-            <a class="journey-card-link" href="#projetos">Conheça o CRT_Assist <span aria-hidden="true">↗</span></a>
-          </article>
-          <article class="journey-card">
-            <span class="card-number">C</span>
-            <div class="card-icon card-icon-orange" aria-hidden="true">⌘</div>
-            <h3>Prática e evolução contínua</h3>
-            <p>Nesse projeto, apliquei Python, PySide6, psutil e ReportLab para conectar uma interface desktop a informações do equipamento e relatórios PDF. Cada etapa ampliou meu aprendizado em automação.</p>
-            <span class="card-status">PYTHON · PYSIDE6 · REPORTLAB</span>
-          </article>
-        </div>
-      </div>
-    </section>
+      <dl class="case-facts">
+        <div><dt>Meu papel</dt><dd>Idealização, análise de requisitos e desenvolvimento</dd></div>
+        <div><dt>Contexto</dt><dd>Projeto de extensão universitária aplicado ao suporte do CRT-RJ</dd></div>
+        <div><dt>Plataforma</dt><dd>Windows 10+, executável portátil para pendrive</dd></div>
+        <div><dt>Tecnologias</dt><dd>Python, PySide6, psutil, ReportLab, PyInstaller</dd></div>
+      </dl>
 
-    <section class="projects-section page-width" id="projetos">
-      <div class="section-index"><span>03</span> / PROJETOS</div>
-      <div class="projects-heading">
-        <div>
-          <p class="section-kicker">FEITO COM INTENÇÃO</p>
-          <h2>Projetos que<br><span>contam uma história.</span></h2>
+      <div class="case-block">
+        <div class="block-label"><span>A</span>O problema</div>
+        <div class="block-body">
+          <p class="block-lead">Cada atendimento dependia de comandos soltos e da memória do técnico.</p>
+          <p>Verificar arquivos do sistema, reparar disco, redefinir a rede ou atualizar programas exigia digitar comandos um a um, com privilégios de administrador. O que foi feito, em qual equipamento e com qual resultado não ficava registrado de forma padronizada, o que dificultava repetir o procedimento, auditar e comprovar o serviço.</p>
         </div>
-        <p class="body-copy">Uma seleção de trabalhos, experimentos e soluções desenvolvidas ao longo da minha jornada.</p>
       </div>
-      <article class="project-card">
-        <div class="project-visual" aria-hidden="true">
-          <span class="project-visual-kicker">FERRAMENTA DE SUPORTE TÉCNICO</span>
-          <span class="project-visual-mark">CRT<span>_</span></span>
-          <span class="project-visual-version">WINDOWS · DESKTOP</span>
+
+      <div class="case-block">
+        <div class="block-label"><span>B</span>A solução</div>
+        <div class="block-body">
+          <p class="block-lead">Um painel único que conduz o técnico por etapas e documenta tudo automaticamente.</p>
+          <ol class="flow" aria-label="Fluxo de atendimento">
+            <li><b>01</b><strong>Identificar</strong><span>Inventário da estação, rede e uso de CPU e memória.</span></li>
+            <li><b>02</b><strong>Diagnosticar</strong><span>Bateria, arquivos do sistema, disco e conexão.</span></li>
+            <li><b>03</b><strong>Reparar</strong><span>SFC, CHKDSK, rede, limpeza e WinGet, com confirmação.</span></li>
+            <li><b>04</b><strong>Registrar</strong><span>Log de auditoria com selo SHA-256 encadeado.</span></li>
+            <li><b>05</b><strong>Comprovar</strong><span>Relatório PDF timbrado e dados do atendimento em JSON.</span></li>
+          </ol>
         </div>
-        <div class="project-details">
-          <div class="project-meta">
-            <span>PROJETO EM DESTAQUE</span>
-            <span class="project-number">01 / 01</span>
+      </div>
+
+      <div class="case-block">
+        <div class="block-label"><span>C</span>A evolução</div>
+        <div class="block-body">
+          <p class="block-lead">Do rascunho no papel a uma aplicação segura e portátil.</p>
+          <div class="evolution">
+            <figure>
+              <a class="shot shot-sketch" href="img/crt-wireframe.png" target="_blank" title="Abrir imagem em tamanho real"><img src="img/crt-wireframe.png" alt="Wireframe desenhado à mão: botões de rotinas à esquerda e área de log à direita." width="691" height="581" loading="lazy"></a>
+              <figcaption><b>1 · Wireframe</b> Organização da tela: rotinas à esquerda, log em tempo real à direita.</figcaption>
+            </figure>
+            <figure>
+              <a class="shot" href="img/crt-prototipo-v1.jpg" target="_blank" title="Abrir imagem em tamanho real"><img src="img/crt-prototipo-v1.jpg" alt="Protótipo em PowerShell com oito botões de rotina e um log de diagnóstico; dados de rede e usuário ocultados." width="944" height="800" loading="lazy"></a>
+              <figcaption><b>2 · Protótipo em PowerShell</b> Validou as rotinas com a equipe. Dados de rede e usuário ocultados.</figcaption>
+            </figure>
+            <figure class="evolution-now">
+              <div class="now-card">
+                <span class="now-tag">VERSÃO ATUAL</span>
+                <p>Reescrita em <strong>Python + PySide6</strong></p>
+                <ul>
+                  <li>Interface moderna com temas claro e escuro</li>
+                  <li>Biblioteca de POPs e histórico de sessões</li>
+                  <li>Reinicialização assistida para o CHKDSK</li>
+                  <li>Um único executável, pronto para pendrive</li>
+                </ul>
+              </div>
+              <figcaption><b>3 · Aplicação final</b> Mais recursos, segurança e documentação técnica.</figcaption>
+            </figure>
           </div>
-          <h3>CRT_Assist</h3>
-          <p class="project-lead">Suporte de TI com mais método, contexto e evidência.</p>
-          <p class="project-description">Desenvolvi uma aplicação desktop que organiza rotinas de suporte técnico em um fluxo assistido: identifica a estação, reúne informações úteis para o diagnóstico, oferece ferramentas de reparo do Windows e ajuda a registrar o atendimento de ponta a ponta.</p>
+        </div>
+      </div>
 
-          <div class="project-operation">
-            <h4>Como funciona</h4>
-            <p>Ao iniciar, coleta localmente dados do equipamento e da conexão, acompanha indicadores de CPU e memória e apresenta módulos para diagnóstico, reparos, auditoria e relatórios. Entre as rotinas disponíveis estão verificações de bateria pelo relatório nativo do Windows e comandos de manutenção de rede, arquivos do sistema, disco e atualizações. As ações e seus resultados são registrados para apoiar a análise técnica.</p>
-            <p>Ao final, reúne inventário e evidências da sessão em um relatório técnico PDF; também oferece um fluxo de reinicialização assistida para validar verificações de disco após o boot.</p>
-          </div>
-
-          <ul class="project-tags" aria-label="Tecnologias e plataforma">
-            <li>Python</li>
-            <li>PySide6</li>
-            <li>Windows</li>
-            <li>psutil</li>
-            <li>ReportLab</li>
+      <div class="case-block">
+        <div class="block-label"><span>D</span>Decisões técnicas</div>
+        <div class="block-body">
+          <p class="block-lead">Como roda como administrador e circula em pendrive, segurança veio primeiro.</p>
+          <ul class="decisions">
+            <li><strong>Log à prova de alteração</strong><span>Cada linha recebe um selo SHA-256 encadeado, verificável na tela, no PDF e no JSON.</span></li>
+            <li><strong>Nada é instalado sem aviso</strong><span>O WinGet lista as atualizações e só instala após confirmação do técnico.</span></li>
+            <li><strong>Limpeza com prévia</strong><span>Mostra o que será apagado por categoria, preserva arquivos recentes e não segue links simbólicos.</span></li>
+            <li><strong>Caminhos protegidos</strong><span>Utilitários do Windows são chamados pelo caminho absoluto em System32.</span></li>
+            <li><strong>Privacidade (LGPD)</strong><span>O histórico guardado no pendrive é apagado automaticamente após 90 dias.</span></li>
+            <li><strong>Documentado</strong><span>Requisitos e decisões registrados em um documento de arquitetura (DAR) versionado.</span></li>
           </ul>
-
-          <div class="project-note">
-            <span aria-hidden="true">i</span>
-            <p>Para executar: Windows 10 ou superior, Python 3.10+ e dependências do projeto. Rotinas administrativas exigem elevação; o PDF timbrado depende do arquivo institucional autorizado.</p>
-          </div>
-
-          <a class="project-link" href="https://github.com/LuizClaudio-83/CRT_Assist" target="_blank" rel="noopener noreferrer">
-            Explorar o repositório no GitHub <span aria-hidden="true">↗</span>
-          </a>
         </div>
-      </article>
+      </div>
+
+      <div class="case-block">
+        <div class="block-label"><span>E</span>Entregas e aprendizados</div>
+        <div class="block-body two-col">
+          <div>
+            <h3>O que o projeto entrega</h3>
+            <ul class="check-list">
+              <li>Relatório técnico em PDF com inventário e evidências</li>
+              <li>Dados de cada atendimento em JSON, com hash do log</li>
+              <li>Registro padronizado de todas as rotinas executadas</li>
+              <li>Executável portátil, sem instalação na estação</li>
+            </ul>
+          </div>
+          <div>
+            <h3>O que aprendi</h3>
+            <ul class="check-list">
+              <li>Levantar requisitos com quem usa a ferramenta no dia a dia</li>
+              <li>Evoluir um protótipo validado até uma aplicação completa</li>
+              <li>Tratar segurança e LGPD desde o desenho da solução</li>
+              <li>Documentar decisões para que outras pessoas possam manter</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="case-footer">
+        <a class="button button-dark" href="https://github.com/LuizClaudio-83/CRT_Assist" target="_blank" rel="noopener noreferrer">
+          Ver o repositório no GitHub <span aria-hidden="true">↗</span>
+        </a>
+        <p>Código de titularidade do CRT-RJ, disponibilizado somente para fins de pesquisa.</p>
+      </div>
     </section>
 
-    <section class="contact-section" id="contato">
-      <div class="page-width contact-inner">
-        <div class="section-index"><span>04</span> / CONTATO</div>
-        <p class="section-kicker">BOAS CONVERSAS COMEÇAM COM UM OI</p>
-        <h2>Tem uma ideia<br>ou oportunidade?</h2>
-        <a class="button button-lime" href="https://www.linkedin.com/in/luiz-claudio-oliveira-da-silva-25758b49/" target="_blank" rel="noopener noreferrer">
-          Me chama no LinkedIn <span aria-hidden="true">↗</span>
+    <!-- ============ OUTROS PROJETOS ============ -->
+    <section class="others" id="outros">
+      <div class="page">
+        <p class="section-index">02 / OUTROS PROJETOS</p>
+        <h2 class="section-title">Também construí</h2>
+        <div class="others-grid">
+          <article class="mini-project">
+            <span class="mini-kicker">APLICAÇÃO WEB</span>
+            <h3>Site profissional com painel administrativo</h3>
+            <p>Site em Flask com banco SQLite, publicação de artigos, formulário de contato com proteção contra spam, área de arquivos e integração com a API do GitHub para listar repositórios.</p>
+            <div class="tags"><span>Python</span><span>Flask</span><span>SQLite</span><span>Testes automatizados</span></div>
+          </article>
+          <article class="mini-project mini-next">
+            <span class="mini-kicker">EM ANDAMENTO</span>
+            <h3>Próximo estudo de caso</h3>
+            <p>Novos projetos de automação e dados entram aqui assim que forem concluídos. Acompanhe pelo LinkedIn.</p>
+            <a class="text-link" href="https://www.linkedin.com/in/luiz-claudio-oliveira-da-silva-25758b49/" target="_blank" rel="me noopener noreferrer">Seguir no LinkedIn <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE ============ -->
+    <section class="about page" id="sobre">
+      <div>
+        <p class="section-index">03 / SOBRE</p>
+        <h2 class="section-title">Quem está por trás dos projetos</h2>
+      </div>
+      <div class="about-body">
+        <p class="about-lead">Atuo na interseção entre infraestrutura, governança e atendimento. Gosto de transformar tarefas repetitivas em processos claros, seguros e fáceis de comprovar.</p>
+        <ul class="timeline">
+          <li><span>2024 — atual</span><strong>Analista de TI e Governança</strong><em>CRT-RJ · Google Workspace, GLPI, gestão de ativos e contratações de TI</em></li>
+          <li><span>2021 — 2024</span><strong>Fiscal de Telecom</strong><em>Vivo · Telefônica Brasil · supervisão de infraestrutura e qualidade</em></li>
+          <li><span>2025</span><strong>Tecnólogo em Análise e Desenvolvimento de Sistemas</strong><em>Unicesumar</em></li>
+        </ul>
+        <div class="tags"><span>ITIL</span><span>GLPI</span><span>Active Directory</span><span>Redes TCP/IP</span><span>PowerShell</span><span>Python</span><span>SQL</span><span>Power BI</span></div>
+        <a class="text-link" href="https://www.linkedin.com/in/luiz-claudio-oliveira-da-silva-25758b49/" target="_blank" rel="me noopener noreferrer">Trajetória completa no LinkedIn <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <!-- ============ CONTATO ============ -->
+    <section class="contact" id="contato">
+      <div class="page contact-inner">
+        <div>
+          <p class="section-index">04 / CONTATO</p>
+          <h2>Vamos conversar sobre automação e operações de TI?</h2>
+          <p class="contact-text">Estou aberto a oportunidades, parcerias e trocas sobre suporte, infraestrutura e governança de TI.</p>
+        </div>
+        <div class="contact-links">
+        <a class="linkedin-card" href="https://www.linkedin.com/in/luiz-claudio-oliveira-da-silva-25758b49/" target="_blank" rel="me noopener noreferrer">
+          <span class="li-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.83v1.54h.06c.53-1 1.84-2.06 3.79-2.06 4.05 0 4.8 2.67 4.8 6.13V21h-4v-4.96c0-1.18-.02-2.7-1.65-2.7-1.65 0-1.9 1.29-1.9 2.62V21h-4V9.75Z"/></svg></span>
+          <span class="li-text">
+            <strong>Luiz Claudio Oliveira da Silva</strong>
+            <span>Analista de TI e Governança · Rio de Janeiro</span>
+          </span>
+          <span class="li-cta">Conectar <span aria-hidden="true">↗</span></span>
         </a>
-        <span class="contact-stamp" aria-hidden="true">LC<span>.</span></span>
+        <a class="github-link" href="https://github.com/LuizClaudio-83" target="_blank" rel="me noopener noreferrer">Ver também no GitHub <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer page-width">
-    <a class="wordmark" href="#inicio" aria-label="Voltar ao início">LC<span>.</span></a>
-    <p>Feito com cuidado por Luiz Claudio Oliveira da Silva.</p>
+  <footer class="site-footer">
+    <a class="brand-mark" href="#inicio" aria-label="Voltar ao início">LC<span>.</span></a>
+    <span>© 2026 Luiz Claudio Oliveira da Silva</span>
+    <span>Rio de Janeiro · Brasil</span>
     <a href="#inicio">Voltar ao topo ↑</a>
   </footer>
 </body>
