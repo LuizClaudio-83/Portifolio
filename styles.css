@@ -956,3 +956,127 @@ p {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* =====================================================================
+   CAMADA DE LEGIBILIDADE E ACESSIBILIDADE
+   Aumenta fontes que estavam entre 7px e 13px e escurece os textos
+   secundários para melhorar o contraste. Fica no fim do arquivo para
+   sobrescrever as regras acima sem alterá-las; apagar este bloco
+   restaura o visual anterior.
+   ===================================================================== */
+
+:root {
+  --muted: #5c5f56;       /* antes #73756e: textos secundários */
+  --soft: #6b6e64;        /* rótulos, índices e legendas */
+}
+
+body {
+  font-size: 17px;
+  line-height: 1.65;
+}
+
+::selection {
+  background: var(--lime);
+  color: var(--ink);
+}
+
+/* Link "Pular para o conteúdo": invisível até receber foco pelo teclado */
+.skip-link {
+  position: absolute;
+  left: 16px;
+  top: -60px;
+  z-index: 20;
+  padding: 10px 16px;
+  background: var(--ink);
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.skip-link:focus {
+  top: 12px;
+}
+
+/* Cabeçalho, botões e links */
+.main-nav { font-size: 15px; color: #45483f; }
+.button { font-size: 15px; min-height: 52px; padding: 0 24px; }
+.text-link,
+.inline-link { font-size: 15px; }
+
+/* Rótulos em caixa alta */
+.eyebrow { font-size: 12px; color: #4f5249; }
+.section-kicker { font-size: 12px; color: var(--soft); }
+.section-index { font-size: 12px; color: var(--soft); }
+.art-card-label { font-size: 11px; }
+.art-card-note { font-size: 14px; }
+.art-caption,
+.scroll-cue { font-size: 11px; color: var(--soft); }
+.art-caption { bottom: -3%; right: 4%; }
+
+/* Topo */
+.hero-intro { font-size: 19px; max-width: 470px; color: var(--muted); }
+.hero h1 span { color: #5d6057; }
+
+/* Sobre */
+.body-copy { font-size: 17px; color: var(--muted); }
+.intro-content .body-copy { max-width: 560px; }
+.intro-aside p { font-size: 18px; }
+.intro-aside > span { font-size: 11px; color: var(--soft); }
+
+/* Trajetória */
+.journey-intro { font-size: 16.5px; max-width: 600px; color: var(--muted); }
+.section-heading h2 span,
+.projects-heading h2 span { color: #5d6057; }
+.journey-grid { padding-left: 0; gap: 18px; }
+.journey-card { padding: 26px 24px 24px; }
+.journey-card h3 { font-size: 19px; }
+.journey-card p { font-size: 15px; color: var(--muted); }
+.card-number { font-size: 13px; color: var(--soft); }
+.card-status { font-size: 11px; color: var(--soft); }
+.journey-card-link { font-size: 13px; }
+
+/* Projetos */
+.projects-heading .body-copy { max-width: 360px; }
+.project-visual-kicker,
+.project-visual-version,
+.project-meta { font-size: 11px; color: var(--soft); }
+.project-details h3 { font-size: 38px; }
+.project-lead { font-size: 18.5px; }
+.project-description,
+.project-operation p { font-size: 16px; color: var(--muted); }
+.project-operation h4 { font-size: 12.5px; }
+.project-tags li { font-size: 12.5px; padding: 7px 12px; color: #4f5249; }
+.project-note p { font-size: 14px; color: var(--muted); }
+.project-note > span { width: 20px; height: 20px; font-size: 12px; }
+.project-link { font-size: 15px; }
+
+/* Contato e rodapé */
+.contact-section .button { position: relative; z-index: 1; }
+.contact-section .section-kicker { color: #c4c7bb; }
+.site-footer p,
+.site-footer > a:last-child { font-size: 13.5px; color: var(--muted); }
+
+@media (max-width: 800px) {
+  .main-nav .nav-contact { font-size: 14px; }
+  .art-card-label { font-size: 9px; }
+  .art-card-note { font-size: 12px; }
+  .journey-grid { grid-template-columns: 1fr; }
+  .journey-card { min-height: 0; }
+}
+
+@media (max-width: 560px) {
+  body { font-size: 16px; }
+  .main-nav .nav-contact { font-size: 13px; }
+  .hero h1 { font-size: 52px; }
+  .hero-intro { font-size: 17px; }
+  .hero-actions { flex-wrap: wrap; gap: 18px; }
+  .body-copy,
+  .journey-intro,
+  .project-description,
+  .project-operation p { font-size: 16px; }
+  .project-meta { font-size: 10.5px; }
+  .project-details h3 { font-size: 31px; }
+  .site-footer { flex-wrap: wrap; justify-content: center; padding-block: 18px; }
+  .site-footer p { max-width: none; font-size: 13px; }
+  .site-footer > a:last-child { font-size: 13px; }
+}
